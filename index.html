@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!--
+  ============================================================
+  編集のしかた
+  ・書き換える場所には「★」を付けています。★ で検索すると順番に見つかります。
+  ・この枠のようなメモ書き（コメント）は、サイトには表示されません。
+  ・ページを増やしたいときは、一番下の「ページの増やし方」を見てください。
+  ============================================================
+-->
+
+<!-- ★ ブラウザのタブと検索結果に出るタイトル -->
+<title>山田 太郎 | ○○大学</title>
+
+<!-- ★ 検索結果に出る説明文 -->
+<meta name="description" content="山田太郎（○○大学 ○○学部）のホームページ。プロフィール、研究内容、業績、連絡先を掲載しています。">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    /* ★ 色を変えたいときはここだけ直せば全体に反映されます */
+    --accent:#1a5fb4;      /* リンクの色 */
+    --banner-a:#16324f;    /* ヘッダーの色（左） */
+    --banner-b:#2f6f7e;    /* ヘッダーの色（右） */
+
+    --text:#202124;
+    --sub:#5f6368;
+    --line:#e0e0e0;
+    --soft:#f4f6f8;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  [hidden]{display:none !important}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;
+    color:var(--text);background:#fff;
+    font-size:16px;line-height:1.9;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent)}
+  a:focus-visible,button:focus-visible{outline:3px solid #8ab4f8;outline-offset:2px}
+  img{max-width:100%;height:auto;display:block}
+
+  .skip{position:absolute;left:-9999px;top:0;background:#fff;padding:8px 14px;z-index:100}
+  .skip:focus{left:8px;top:8px}
+
+  /* ===== 上部のメニューバー ===== */
+  .topbar{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    height:64px;padding:0 28px;
+    display:flex;align-items:center;justify-content:space-between;gap:20px;
+    color:#fff;transition:background-color .2s,color .2s,box-shadow .2s;
+  }
+  .topbar.solid{background:#fff;color:var(--text);box-shadow:0 1px 4px rgba(0,0,0,.2)}
+  .site-name{color:inherit;text-decoration:none;font-size:1.05rem;font-weight:500;letter-spacing:.04em;white-space:nowrap}
+  .menu{display:flex;gap:4px}
+  .menu a{
+    color:inherit;text-decoration:none;font-size:.92rem;
+    padding:6px 12px;border-bottom:2px solid transparent;
+  }
+  .menu a:hover{border-bottom-color:currentColor}
+  .menu a[aria-current="page"]{border-bottom-color:currentColor;font-weight:500}
+  .menu-button{
+    display:none;background:none;border:0;color:inherit;cursor:pointer;
+    font-size:1.6rem;line-height:1;padding:6px 8px;
+  }
+
+  /* ===== ヘッダー（大きな帯）===== */
+  .banner{
+    min-height:440px;padding:110px 24px 70px;
+    display:grid;place-items:center;text-align:center;color:#fff;
+    background:
+      radial-gradient(ellipse at 18% 0%,rgba(255,255,255,.16),transparent 55%),
+      linear-gradient(120deg,var(--banner-a),var(--banner-b));
+    background-size:cover;background-position:center;
+  }
+  /* ★ ヘッダーに写真を使いたいとき：
+       header.jpg という名前の写真を index.html と同じ場所にアップロードし、
+       下の行の先頭と末尾にある記号（スラッシュと星印の2文字ずつ）を消してください。 */
+  /* .banner{background-image:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,.42)),url("header.jpg")} */
+
+  .banner.sub{min-height:250px;padding-bottom:48px}
+  .banner h1{
+    font-weight:300;line-height:1.35;letter-spacing:.08em;
+    font-size:clamp(2.1rem,6.2vw,4rem);
+    outline:none;
+  }
+  .banner.sub h1{font-size:clamp(1.8rem,4.6vw,2.8rem);letter-spacing:.06em}
+  .banner p{margin-top:14px;font-size:1.05rem;letter-spacing:.04em;opacity:.92}
+
+  /* ===== 本文 ===== */
+  .page{max-width:960px;margin:0 auto;padding:60px 28px 80px}
+  .page + .page{border-top:1px solid var(--line)}
+  .page-title{font-size:1.8rem;font-weight:400;margin-bottom:28px}
+  .js .page-title{display:none}
+  .js .page + .page{border-top:0}
+
+  h3{
+    font-size:1.35rem;font-weight:500;line-height:1.5;
+    margin:56px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--line);
+  }
+  .page-title + h3{margin-top:0}
+  h4{font-size:1.08rem;font-weight:700;margin:0 0 6px}
+  p{max-width:44em}
+  p + p{margin-top:1em}
+
+  /* 日付＋内容のリスト（お知らせ、略歴） */
+  .rows{list-style:none}
+  .rows li{
+    display:grid;grid-template-columns:9em 1fr;gap:4px 24px;
+    padding:12px 0;border-bottom:1px solid var(--line);
+  }
+  .rows .when{color:var(--sub);font-variant-numeric:tabular-nums}
+
+  /* プロフィール */
+  .profile{display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:start}
+  .photo{
+    aspect-ratio:1/1;background:var(--soft);color:var(--sub);
+    display:grid;place-items:center;font-size:.9rem;overflow:hidden;
+  }
+  .photo img{width:100%;height:100%;object-fit:cover}
+  .facts{display:grid;grid-template-columns:7em 1fr;gap:10px 20px}
+  .facts dt{color:var(--sub)}
+
+  /* 研究テーマ */
+  .themes{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 48px}
+  .themes p{font-size:.97rem}
+
+  /* 業績 */
+  .pubs{padding-left:1.7em}
+  .pubs li{margin-bottom:16px;padding-left:4px}
+  .pubs .title{font-weight:500}
+  .pubs .where{display:block;color:var(--sub);font-size:.94rem}
+
+  .map{margin-top:28px;border:0;width:100%;height:340px;background:var(--soft)}
+
+  footer{
+    border-top:1px solid var(--line);padding:28px;
+    text-align:center;color:var(--sub);font-size:.85rem;
+  }
+
+  /* ===== スマホ表示 ===== */
+  @media (max-width:760px){
+    .topbar{padding:0 16px}
+    .menu-button{display:block}
+    .menu{
+      display:none;position:absolute;top:64px;left:0;right:0;
+      flex-direction:column;gap:0;padding:8px 0;
+      background:#fff;color:var(--text);box-shadow:0 4px 8px rgba(0,0,0,.18);
+    }
+    .menu.open{display:flex}
+    .menu a{padding:14px 24px;border-bottom:0;border-left:3px solid transparent}
+    .menu a[aria-current="page"]{border-left-color:var(--accent)}
+    .banner{min-height:340px}
+    .banner.sub{min-height:210px}
+    .page{padding:44px 20px 64px}
+    .profile{grid-template-columns:1fr;gap:28px}
+    .photo{max-width:200px}
+    .themes{grid-template-columns:1fr}
+    .rows li{grid-template-columns:1fr}
+    .facts{grid-template-columns:1fr;gap:0}
+    .facts dd{margin-bottom:12px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .topbar{transition:none}
+  }
+</style>
+</head>
+
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<!-- ===== 上部のメニューバー ===== -->
+<header class="topbar" id="topbar">
+  <!-- ★ 左上に出るサイト名 -->
+  <a class="site-name" href="#home">山田 太郎</a>
+
+  <button class="menu-button" id="menu-button" aria-label="メニューを開く" aria-expanded="false" aria-controls="menu">&#9776;</button>
+
+  <!-- メニュー。ページを増減したらここも直します -->
+  <nav class="menu" id="menu" aria-label="メインメニュー">
+    <a href="#home">ホーム</a>
+    <a href="#profile">プロフィール</a>
+    <a href="#research">研究</a>
+    <a href="#works">業績</a>
+    <a href="#contact">連絡先</a>
+  </nav>
+</header>
+
+<!-- ===== ヘッダー（大きな帯）===== -->
+<div class="banner" id="banner">
+  <div>
+    <!-- ★ トップページに大きく出る名前 -->
+    <h1 id="banner-title" tabindex="-1">山田 太郎</h1>
+    <!-- ★ 名前の下に出る所属・肩書き -->
+    <p id="banner-sub">○○大学 ○○学部 ○○学科　准教授</p>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ==================== ホーム ==================== -->
+  <section class="page" id="home" data-title="ホーム">
+    <h2 class="page-title">ホーム</h2>
+
+    <h3>ごあいさつ</h3>
+    <!-- ★ 自己紹介の文章 -->
+    <p>○○大学の山田太郎です。○○を対象に、○○の手法を用いて○○の解明に取り組んでいます。</p>
+    <p>このページでは、研究内容や業績、連絡先を紹介しています。共同研究や進学のご相談は<a href="#contact">連絡先</a>からお気軽にどうぞ。</p>
+
+    <h3>お知らせ</h3>
+    <!-- ★ 新しいお知らせは一番上に <li>〜</li> を1つコピーして追加 -->
+    <ul class="rows">
+      <li><span class="when">2026年9月21日</span><span>ホームページを公開しました。</span></li>
+      <li><span class="when">2026年8月1日</span><span>論文が ○○ 誌に掲載されました。</span></li>
+      <li><span class="when">2026年4月1日</span><span>○○大学 ○○学部に着任しました。</span></li>
+    </ul>
+  </section>
+
+  <!-- ==================== プロフィール ==================== -->
+  <section class="page" id="profile" data-title="プロフィール">
+    <h2 class="page-title">プロフィール</h2>
+
+    <div class="profile">
+      <!-- ★ 顔写真を使うとき：photo.jpg をアップロードして、
+           下の1行を <div class="photo"><img src="photo.jpg" alt="山田太郎の写真"></div> に置き換える -->
+      <div class="photo">写真</div>
+
+      <!-- ★ 基本情報 -->
+      <dl class="facts">
+        <dt>氏名</dt><dd>山田 太郎（やまだ たろう）</dd>
+        <dt>所属</dt><dd>○○大学 ○○学部 ○○学科</dd>
+        <dt>職位</dt><dd>准教授</dd>
+        <dt>学位</dt><dd>博士（○○学）</dd>
+        <dt>専門分野</dt><dd>○○学、○○工学</dd>
+        <dt>所属学会</dt><dd>○○学会、○○協会</dd>
+      </dl>
+    </div>
+
+    <h3>略歴</h3>
+    <!-- ★ 学歴・職歴 -->
+    <ul class="rows">
+      <li><span class="when">2026年4月 – 現在</span><span>○○大学 ○○学部 准教授</span></li>
+      <li><span class="when">2021年 – 2026年</span><span>○○大学 ○○研究科 助教</span></li>
+      <li><span class="when">2021年3月</span><span>○○大学大学院 ○○研究科 博士後期課程 修了</span></li>
+      <li><span class="when">2016年3月</span><span>○○大学 ○○学部 卒業</span></li>
+    </ul>
+  </section>
+
+  <!-- ==================== 研究 ==================== -->
+  <section class="page" id="research" data-title="研究">
+    <h2 class="page-title">研究</h2>
+
+    <h3>研究の概要</h3>
+    <!-- ★ 研究全体の説明 -->
+    <p>○○はなぜ起こるのか、どうすれば○○できるのか。この問いに、実験と数理モデルの両面から取り組んでいます。</p>
+
+    <h3>研究テーマ</h3>
+    <!-- ★ テーマは <div>〜</div> を1つコピーすれば増やせます -->
+    <div class="themes">
+      <div>
+        <h4>テーマ1の名前</h4>
+        <p>このテーマで何を明らかにしようとしているか、どんな方法を使っているかを3〜4行で書きます。</p>
+      </div>
+      <div>
+        <h4>テーマ2の名前</h4>
+        <p>このテーマで何を明らかにしようとしているか、どんな方法を使っているかを3〜4行で書きます。</p>
+      </div>
+      <div>
+        <h4>テーマ3の名前</h4>
+        <p>このテーマで何を明らかにしようとしているか、どんな方法を使っているかを3〜4行で書きます。</p>
+      </div>
+      <div>
+        <h4>テーマ4の名前</h4>
+        <p>このテーマで何を明らかにしようとしているか、どんな方法を使っているかを3〜4行で書きます。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 業績 ==================== -->
+  <section class="page" id="works" data-title="業績">
+    <h2 class="page-title">業績</h2>
+
+    <h3>論文</h3>
+    <!-- ★ 新しいものを上に。<li>〜</li> を1つコピーして増やします -->
+    <ol class="pubs" reversed>
+      <li>
+        <span class="title">論文のタイトルをここに書く</span>
+        <span class="where">山田太郎, 共著者名. <em>雑誌名</em>, 巻(号), ページ, 2026. <a href="https://doi.org/">DOI</a></span>
+      </li>
+      <li>
+        <span class="title">論文のタイトルをここに書く</span>
+        <span class="where">共著者名, 山田太郎. <em>雑誌名</em>, 巻(号), ページ, 2025.</span>
+      </li>
+    </ol>
+
+    <h3>学会発表</h3>
+    <ol class="pubs" reversed>
+      <li>
+        <span class="title">発表のタイトルをここに書く</span>
+        <span class="where">山田太郎, 共著者名. 第○回 ○○学会大会, 開催地, 2026年9月.</span>
+      </li>
+    </ol>
+
+    <h3>受賞・研究費など</h3>
+    <ul class="rows">
+      <li><span class="when">2026年</span><span>○○学会 奨励賞</span></li>
+      <li><span class="when">2025 – 2027年度</span><span>科学研究費補助金 若手研究「課題名」（代表）</span></li>
+    </ul>
+  </section>
+
+  <!-- ==================== 連絡先 ==================== -->
+  <section class="page" id="contact" data-title="連絡先">
+    <h2 class="page-title">連絡先</h2>
+
+    <h3>連絡先</h3>
+    <!-- ★ メールアドレスは迷惑メール対策で @ を [at] と書くのがおすすめ -->
+    <dl class="facts">
+      <dt>メール</dt><dd>yamada [at] example.ac.jp（[at] を @ に変えてください）</dd>
+      <dt>住所</dt><dd>〒000-0000　○○県○○市○○町1-1　○○大学 ○号館 ○階 ○○号室</dd>
+      <dt>電話</dt><dd>00-0000-0000</dd>
+    </dl>
+
+    <!-- ★ Googleマップを載せたいとき：
+         Googleマップで場所を開く →「共有」→「地図を埋め込む」→「HTMLをコピー」。
+         コピーした <iframe ...></iframe> を下の行に貼り付け、iframe の直後に class="map" を書き足す
+         例： <iframe class="map" src="https://www.google.com/maps/embed?..." loading="lazy"></iframe> -->
+
+  </section>
+
+</main>
+
+<footer>
+  <!-- ★ 名前を書き換え。年は自動で今年になります -->
+  &copy; <span id="year">2026</span> 山田 太郎
+</footer>
+
+<!--
+  ============================================================
+  ページの増やし方（例：「講義」ページを足す）
+  1. 上の <section class="page" id="contact" ...>〜</section> を丸ごとコピーして貼り付ける
+  2. id="contact" を id="lecture" に、data-title="連絡先" を data-title="講義" に変える
+  3. メニューに <a href="#lecture">講義</a> を1行足す
+  ============================================================
+-->
+
+<!-- ここから下は動きを付けるプログラムです。触らなくて大丈夫です -->
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+
+  var pages   = Array.prototype.slice.call(document.querySelectorAll('.page'));
+  var links   = Array.prototype.slice.call(document.querySelectorAll('#menu a'));
+  var topbar  = document.getElementById('topbar');
+  var banner  = document.getElementById('banner');
+  var titleEl = document.getElementById('banner-title');
+  var subEl   = document.getElementById('banner-sub');
+  var menu    = document.getElementById('menu');
+  var button  = document.getElementById('menu-button');
+
+  // ブラウザが勝手に途中までスクロールしないよう、ページの id は控えてから外す
+  var byId = {};
+  pages.forEach(function(p){ byId[p.id] = p; p.removeAttribute('id'); });
+
+  var siteTitle = titleEl.textContent;
+  var docTitle  = document.title;
+  var first = true;
+
+  function closeMenu(){
+    menu.classList.remove('open');
+    button.setAttribute('aria-expanded','false');
+  }
+
+  function show(){
+    var id = decodeURIComponent(location.hash.slice(1)) || 'home';
+    var page = byId[id];
+    if(!page){ id = 'home'; page = byId.home; }
+
+    pages.forEach(function(p){ p.hidden = (p !== page); });
+    links.forEach(function(a){
+      if(a.getAttribute('href') === '#' + id){ a.setAttribute('aria-current','page'); }
+      else{ a.removeAttribute('aria-current'); }
+    });
+
+    var isHome = (id === 'home');
+    var name = page.getAttribute('data-title') || '';
+    banner.classList.toggle('sub', !isHome);
+    titleEl.textContent = isHome ? siteTitle : name;
+    subEl.hidden = !isHome;
+    document.title = isHome ? docTitle : name + ' | ' + docTitle;
+
+    closeMenu();
+    window.scrollTo(0,0);
+    if(!first){ titleEl.focus({preventScroll:true}); }
+    first = false;
+  }
+
+  function onScroll(){
+    topbar.classList.toggle('solid', window.scrollY > 24);
+  }
+
+  button.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    button.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if(open){ topbar.classList.add('solid'); } else { onScroll(); }
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeMenu(); onScroll(); } });
+
+  window.addEventListener('hashchange', show);
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+  show();
+  onScroll();
+})();
+</script>
+</body>
+</html>
