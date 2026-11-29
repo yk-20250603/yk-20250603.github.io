@@ -24,17 +24,17 @@ lead_en: "I study chemical processes where particles, fluids, and electromagneti
 links:
   - { label: "researchmap",     url: "https://researchmap.jp/yokook" }
   - { label: "Google Scholar",  url: "https://scholar.google.com/citations?hl=ja&user=cLlrOR0AAAAJ&view_op=list_works&gmla=AN_4Zu9KmBHRzmgcftvYW3B5LvywtHb1n9oyof3PT8jaq_j2hN2oi4vT4WCehQcUVsqz3YfjJir_G9cckrHWXYzMGJahCZrrhWPxyNI46uRd7lEJlu2HUMbP6y8" }
-  - { label: "ORCID",           url: "https://orcid.org/" }
+  - { label: "ORCID",           url: "https://orcid.org/0009-0009-6597-5574" }
   - { label: "GitHub",          url: "https://github.com/yk-20250603" }
   - { label: "研究室 / Lab",     url: "https://wps.itc.kansai-u.ac.jp/heat/" }
 
 # 経歴（新しい順）
 biography:
-  - { date: "2026.04 –",          ja: "関西大学 環境都市工学部 エネルギー環境・化学工学科 助教", en: "Assistant Professor, Kansai University" }
-  - { date: "2021.04 – 2026.03",  ja: "住友化学株式会社",                                        en: "Sumitomo Chemical Co., Ltd." }
-  - { date: "2021.03",            ja: "九州大学大学院 工学府 物質プロセス工学専攻 博士後期課程修了　博士（工学）", en: "Ph.D. (Eng.), Materials Process Engineering, Kyushu University" }
-  - { date: "2018.03",            ja: "九州大学大学院 工学府 化学システム工学専攻 修士課程修了",  en: "M.Eng., Chemical Systems Engineering, Kyushu University" }
-  - { date: "2016.03",            ja: "九州大学 工学部 物質科学工学科 卒業",                     en: "B.Eng., Materials Science and Engineering, Kyushu University" }
+  - { date: "2026.04 –", ja: "関西大学 環境都市工学部 エネルギー環境・化学工学科 助教", en: "Assistant Professor, Kansai University" }
+  - { date: "2021.04 – 2026.03",  ja: "住友化学株式会社", en: "Sumitomo Chemical Co., Ltd." }
+  - { date: "2021.03", ja: "九州大学大学院 工学府 物質プロセス工学専攻 博士後期課程修了　博士（工学）", en: "Ph.D. (Eng.), Materials Process Engineering, Kyushu University" }
+  - { date: "2018.03", ja: "九州大学大学院 工学府 化学システム工学専攻 修士課程修了", en: "M.Eng., Chemical Systems Engineering, Kyushu University" }
+  - { date: "2016.03", ja: "九州大学 工学部 物質科学工学科 卒業", en: "B.Eng., Materials Science and Engineering, Kyushu University" }
 
 # 教育活動
 teaching:
@@ -42,7 +42,7 @@ teaching:
   - { term: "2026–", ja: "（実験・演習名）", en: "(Laboratory course)" }
 
 # 所属学会
-memberships_ja: "化学工学会、日本エネルギー学会、粉体工学会、日本電磁波エネルギー応用学会（← 書き換えてください）"
+memberships_ja: "化学工学会，機械学会，熱電学会"
 memberships_en: "SCEJ, JIE, SPTJ, JEMEA (edit me)"
 
 # 受賞・研究費（空ならセクションごと非表示）
