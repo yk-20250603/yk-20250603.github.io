@@ -23,7 +23,7 @@ lead_en: "I study chemical processes where particles, fluids, and electromagneti
 # 外部リンク（アイコン代わりのラベル）
 links:
   - { label: "researchmap",     url: "https://researchmap.jp/yokook" }
-  - { label: "Google Scholar",  url: "https://scholar.google.com/" }
+  - { label: "Google Scholar",  url: "https://scholar.google.com/citations?hl=ja&user=cLlrOR0AAAAJ&view_op=list_works&gmla=AN_4Zu9KmBHRzmgcftvYW3B5LvywtHb1n9oyof3PT8jaq_j2hN2oi4vT4WCehQcUVsqz3YfjJir_G9cckrHWXYzMGJahCZrrhWPxyNI46uRd7lEJlu2HUMbP6y8" }
   - { label: "ORCID",           url: "https://orcid.org/" }
   - { label: "GitHub",          url: "https://github.com/yk-20250603" }
   - { label: "研究室 / Lab",     url: "https://wps.itc.kansai-u.ac.jp/heat/" }
