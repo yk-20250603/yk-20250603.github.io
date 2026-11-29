@@ -1,0 +1,52 @@
+# =========================================================
+#  プロフィール（トップページ上部・経歴・教育活動・連絡先）
+#  _ja と _en の両方を書くと、日本語ページ / 英語ページで切り替わります
+# =========================================================
+name_ja: "横尾 健人"
+name_en: "Kento YOKOO"
+photo: "/assets/img/profile.svg"        # 写真に差し替え（例: /assets/img/yokoo.jpg）
+
+position_ja: "助教"
+position_en: "Assistant Professor"
+affiliation_ja: "関西大学 環境都市工学部 エネルギー環境・化学工学科<br>熱エネルギー工学研究室"
+affiliation_en: "Thermal Energy Engineering Laboratory,<br>Department of Energy, Environment and Chemical Engineering,<br>Faculty of Environmental and Urban Engineering, Kansai University"
+address_ja: "〒564-8680 大阪府吹田市山手町3-3-35（居室：○号館○○室）"
+address_en: "3-3-35 Yamate-cho, Suita, Osaka 564-8680, Japan"
+
+# 連絡先（スパム対策で [at] 表記）
+email: "yokook [at] kansai-u.ac.jp"
+
+# 一言紹介（ヒーロー部分）
+lead_ja: "粒子・流体・電磁場がからみ合う化学プロセスを、シミュレーションと実験の両面から解き明かし、装置設計につなげる研究をしています。"
+lead_en: "I study chemical processes where particles, fluids, and electromagnetic fields interact, combining simulation and experiment to inform equipment design."
+
+# 外部リンク（アイコン代わりのラベル）
+links:
+  - { label: "researchmap",     url: "https://researchmap.jp/yokook" }
+  - { label: "Google Scholar",  url: "https://scholar.google.com/" }
+  - { label: "ORCID",           url: "https://orcid.org/" }
+  - { label: "GitHub",          url: "https://github.com/yk-20250603" }
+  - { label: "研究室 / Lab",     url: "https://wps.itc.kansai-u.ac.jp/heat/" }
+
+# 経歴（新しい順）
+biography:
+  - { date: "2026.04 –",          ja: "関西大学 環境都市工学部 エネルギー環境・化学工学科 助教", en: "Assistant Professor, Kansai University" }
+  - { date: "2021.04 – 2026.03",  ja: "住友化学株式会社",                                        en: "Sumitomo Chemical Co., Ltd." }
+  - { date: "2021.03",            ja: "九州大学大学院 工学府 物質プロセス工学専攻 博士後期課程修了　博士（工学）", en: "Ph.D. (Eng.), Materials Process Engineering, Kyushu University" }
+  - { date: "2018.03",            ja: "九州大学大学院 工学府 化学システム工学専攻 修士課程修了",  en: "M.Eng., Chemical Systems Engineering, Kyushu University" }
+  - { date: "2016.03",            ja: "九州大学 工学部 物質科学工学科 卒業",                     en: "B.Eng., Materials Science and Engineering, Kyushu University" }
+
+# 教育活動
+teaching:
+  - { term: "2026–", ja: "（担当科目名）", en: "(Course title)" }
+  - { term: "2026–", ja: "（実験・演習名）", en: "(Laboratory course)" }
+
+# 所属学会
+memberships_ja: "化学工学会、日本エネルギー学会、粉体工学会、日本電磁波エネルギー応用学会（← 書き換えてください）"
+memberships_en: "SCEJ, JIE, SPTJ, JEMEA (edit me)"
+
+# 受賞・研究費（空ならセクションごと非表示）
+awards: []
+#  - { date: "2026", ja: "○○賞", en: "○○ Award" }
+grants: []
+#  - { date: "2026–2028", ja: "科研費 若手研究「○○」代表", en: "JSPS KAKENHI (Early-Career), PI" }

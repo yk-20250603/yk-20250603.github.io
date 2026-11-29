@@ -1,0 +1,20 @@
+{%- assign L = page.lang | default: "ja" -%}
+{%- if L == "en" -%}{%- assign home = "/en/" | relative_url -%}{%- else -%}{%- assign home = "/" | relative_url -%}{%- endif -%}
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="{{ home }}">{% if L == "en" %}{{ site.data.profile.name_en }}{% else %}{{ site.data.profile.name_ja }}{% endif %}</a>
+    <nav class="menu">
+      <a href="{{ home }}#about">About</a>
+      <a href="{{ home }}#research">Research</a>
+      <a href="{{ home }}#news">News</a>
+      <a href="{{ home }}#publications">Publications</a>
+      <a href="{{ '/blog/' | relative_url }}">Blog</a>
+      <a href="{{ '/repository/' | relative_url }}">Repository</a>
+      {%- if L == "en" %}
+      <a class="lang" href="{{ '/' | relative_url }}">日本語</a>
+      {%- else %}
+      <a class="lang" href="{{ '/en/' | relative_url }}">English</a>
+      {%- endif %}
+    </nav>
+  </div>
+</header>

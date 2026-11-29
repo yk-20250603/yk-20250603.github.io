@@ -1,0 +1,27 @@
+# =========================================================
+#  研究テーマ（トップの Research セクション）
+#  image は任意。/assets/img/ に置いた図のパス
+# =========================================================
+- id: cfd-dem
+  title_ja: "CFD-DEM シミュレーション"
+  title_en: "CFD-DEM simulation"
+  desc_ja: "流体（有限体積法）と粒子（離散要素法）の連成解析に、MPI並列化・適応格子細分化（AMR）・適応粗視化・符号付き距離関数（SDF）による壁面表現を組み合わせ、流動層などの大規模粉体プロセスを解析します。（詳細は近日公開）"
+  desc_en: "Coupled CFD (FVM) and DEM with MPI parallelization, adaptive mesh refinement, adaptive coarse graining, and signed-distance-function walls, applied to large-scale particulate processes such as fluidized beds."
+  keywords: [CFD, FVM, DEM, MPI, AMR, Adaptive coarse graining, SDF, 流動層]
+  image: ""
+
+- id: microwave
+  title_ja: "化学プロセスへのマイクロ波の適用（液液・気固系）"
+  title_en: "Microwave-assisted chemical processes (liquid–liquid, gas–solid)"
+  desc_ja: "動的な油水二相系を対象に、マイクロ波照射が流動や界面の挙動に与える影響を調べています。気固系にマイクロ波を照射する実験装置の構築も進めています。FDTD法による電磁場解析、液液二相流CFD、FDTD–CFD–DEM連成解析、密度汎関数法・分子動力学法による分子スケール解析を組み合わせ、実験だけでは捉えにくい現象の発現機構の解明を目指しています。"
+  desc_en: "Effects of microwave irradiation on flow and interfacial behavior in dynamic oil–water systems, and a new gas–solid irradiation setup. FDTD electromagnetics, two-phase CFD, FDTD–CFD–DEM coupling, and DFT/MD are combined to uncover mechanisms hard to capture by experiment alone."
+  keywords: [Microwave, Self-propelled droplet, Marangoni effect, Schlieren method, Multiphase flow, Inverse problem, FDTD, MD]
+  image: ""
+
+- id: numerical-materials
+  title_ja: "数値材料実験"
+  title_en: "Numerical materials testing"
+  desc_ja: "有限要素法と均質化法により、材料の微視構造から巨視的な特性を計算で予測します。（詳細は近日公開）"
+  desc_en: "Predicting macroscopic material properties from microstructure using FEM and homogenization."
+  keywords: [FEM, Homogenization method]
+  image: ""

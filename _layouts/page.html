@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article class="page">
+  <h1 class="page-title">{{ page.title }}</h1>
+  {% if page.subtitle %}<p class="page-sub">{{ page.subtitle }}</p>{% endif %}
+  {% if page.updated %}<p class="updated">最終更新: {{ page.updated | date: "%Y-%m-%d" }}</p>{% endif %}
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>

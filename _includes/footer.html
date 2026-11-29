@@ -1,0 +1,9 @@
+<footer class="foot">
+  <div class="wrap">
+    <p>© {{ site.time | date: "%Y" }} {{ site.data.profile.name_en }}（{{ site.data.profile.name_ja }}）
+      · <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      {%- for l in site.data.profile.links %}{% if l.label == "GitHub" %} · <a href="{{ l.url }}">GitHub</a>{% endif %}{% endfor %}
+    </p>
+    <p class="small">Built with Jekyll on GitHub Pages.</p>
+  </div>
+</footer>

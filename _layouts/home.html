@@ -1,0 +1,140 @@
+---
+layout: default
+---
+{%- comment -%}
+  トップページ（日本語 / 英語共通）。内容は _data/*.yml から読み込みます。
+  page.lang が "en" なら英語、それ以外は日本語。
+{%- endcomment -%}
+{%- assign L = page.lang | default: "ja" -%}
+{%- assign P = site.data.profile -%}
+{%- assign kName = "name_" | append: L -%}
+{%- assign kPos = "position_" | append: L -%}
+{%- assign kAff = "affiliation_" | append: L -%}
+{%- assign kAddr = "address_" | append: L -%}
+{%- assign kLead = "lead_" | append: L -%}
+{%- assign kTitle = "title_" | append: L -%}
+{%- assign kDesc = "desc_" | append: L -%}
+
+<!-- ===== プロフィール ===== -->
+<section class="hero" id="about">
+  <img class="avatar" src="{{ P.photo | relative_url }}" alt="{{ P[kName] }}">
+  <div class="hero-text">
+    <h1>{{ P.name_ja }} <span>{{ P.name_en }}</span></h1>
+    <p class="position">{{ P[kPos] }}</p>
+    <p class="aff">{{ P[kAff] }}</p>
+    <p class="lead">{{ P[kLead] }}</p>
+    <p class="links">
+      {%- for l in P.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor -%}
+    </p>
+  </div>
+</section>
+
+{%- assign intro_text = content | strip_html | strip -%}
+{%- if intro_text != "" %}
+<section class="sec intro prose">
+  {{ content }}
+</section>
+{%- endif %}
+
+<!-- ===== 研究テーマ ===== -->
+<section class="sec" id="research">
+  <h2>{% if L == "en" %}Research{% else %}研究テーマ{% endif %}</h2>
+  <div class="themes">
+    {%- for r in site.data.research %}
+    <article class="theme" id="{{ r.id }}">
+      {%- if r.image != "" and r.image %}<img src="{{ r.image | relative_url }}" alt="">{% endif %}
+      <h3><span class="num">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</span>{{ r[kTitle] }}</h3>
+      <p>{{ r[kDesc] }}</p>
+      <p class="kw">{% for k in r.keywords %}<span>{{ k }}</span>{% endfor %}</p>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<!-- ===== ニュース ===== -->
+<section class="sec" id="news">
+  <h2>News</h2>
+  <ul class="news">
+    {%- for n in site.data.news limit: 10 %}
+    <li><time>{{ n.date | date: "%Y.%m.%d" }}</time><span>{{ n[L] | markdownify | remove: "<p>" | remove: "</p>" }}</span></li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<!-- ===== ブログ（最新5件） ===== -->
+<section class="sec" id="blog">
+  <h2>Blog <a class="more" href="{{ '/blog/' | relative_url }}">{% if L == "en" %}All posts{% else %}すべての記事{% endif %} →</a></h2>
+  <ul class="post-list">
+    {%- for post in site.posts limit: 5 %}
+    <li>
+      <time>{{ post.date | date: "%Y.%m.%d" }}</time>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      {%- if post.summary %}<small>{{ post.summary }}</small>{% endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<!-- ===== 経歴 ===== -->
+<section class="sec" id="biography">
+  <h2>{% if L == "en" %}Biography{% else %}経歴{% endif %}</h2>
+  <dl class="timeline">
+    {%- for b in P.biography %}
+    <dt>{{ b.date }}</dt><dd>{{ b[L] }}</dd>
+    {%- endfor %}
+  </dl>
+  {%- assign kMem = "memberships_" | append: L %}
+  <p class="small"><b>{% if L == "en" %}Memberships{% else %}所属学会{% endif %}:</b> {{ P[kMem] }}</p>
+</section>
+
+<!-- ===== 研究業績 ===== -->
+{%- assign PUB = site.data.publications -%}
+<section class="sec" id="publications">
+  <h2>Publications <a class="more" href="https://researchmap.jp/yokook" target="_blank" rel="noopener">researchmap →</a></h2>
+
+  {%- assign cats = "journals,international,domestic,others" | split: "," -%}
+  {%- if L == "en" -%}
+    {%- assign heads = "Journal Papers,International Conferences,Domestic Conferences,Others" | split: "," -%}
+  {%- else -%}
+    {%- assign heads = "原著論文,国際会議,国内学会,その他（解説・著書など）" | split: "," -%}
+  {%- endif -%}
+
+  {%- for c in cats %}
+  {%- assign items = PUB[c] -%}
+  {%- if items and items.size > 0 %}
+  <h3>{{ heads[forloop.index0] }} <small>({{ items.size }})</small></h3>
+  <ol class="pubs" reversed>
+    {%- for p in items %}
+    <li>
+      <span class="au">{{ p.authors | replace: "K. Yokoo", "<b>K. Yokoo</b>" | replace: "横尾健人", "<b>横尾健人</b>" | replace: "横尾 健人", "<b>横尾 健人</b>" }}</span><br>
+      <span class="ti">{{ p.title }}</span><br>
+      <i>{{ p.venue }}</i>{% if p.detail %}, {{ p.detail }}{% endif %} ({{ p.year }}){% if p.note %} <span class="note">[{{ p.note }}]</span>{% endif %}
+      {%- for l in p.links %} <a class="plink" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor %}
+    </li>
+    {%- endfor %}
+  </ol>
+  {%- endif %}
+  {%- endfor %}
+</section>
+
+<!-- ===== 教育・受賞・研究費 ===== -->
+<section class="sec" id="teaching">
+  <h2>{% if L == "en" %}Teaching{% else %}教育活動{% endif %}</h2>
+  <ul class="plain">
+    {%- for t in P.teaching %}<li><span class="date">{{ t.term }}</span>{{ t[L] }}</li>{% endfor %}
+  </ul>
+  {%- if P.awards.size > 0 %}
+  <h3>{% if L == "en" %}Awards{% else %}受賞{% endif %}</h3>
+  <ul class="plain">{% for a in P.awards %}<li><span class="date">{{ a.date }}</span>{{ a[L] }}</li>{% endfor %}</ul>
+  {%- endif %}
+  {%- if P.grants.size > 0 %}
+  <h3>{% if L == "en" %}Grants{% else %}研究費{% endif %}</h3>
+  <ul class="plain">{% for g in P.grants %}<li><span class="date">{{ g.date }}</span>{{ g[L] }}</li>{% endfor %}</ul>
+  {%- endif %}
+</section>
+
+<!-- ===== 連絡先 ===== -->
+<section class="sec" id="contact">
+  <h2>Contact</h2>
+  <p>{{ P[kAff] }}<br>{{ P[kAddr] }}<br>E-mail: <code>{{ P.email }}</code></p>
+</section>

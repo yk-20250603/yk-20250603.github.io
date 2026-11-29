@@ -1,0 +1,42 @@
+# =========================================================
+#  サイト全体の設定（GitHub Pages / Jekyll）
+#  GitHub ユーザー名: yk-20250603
+#  ※ このファイルを変えたときはローカルプレビューの再起動が必要
+# =========================================================
+title: "Kento YOKOO"
+title_ja: "横尾 健人"
+description: "横尾健人（関西大学 環境都市工学部）の研究者ホームページ。CFD-DEM、マイクロ波化学プロセス、数値材料実験。"
+url: "https://yk-20250603.github.io"   # 独自ドメインを使うならそのURL
+baseurl: ""                          # USERNAME.github.io リポジトリなら空のまま
+
+lang: ja
+timezone: Asia/Tokyo
+
+# ブログ記事のURL形式  例: /blog/2026/07/29/powder-seminar/
+permalink: /blog/:year/:month/:day/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-feed      # /feed.xml にRSSを自動生成（ブログ購読用）
+
+feed:
+  path: feed.xml
+
+# 記事のデフォルト値（各記事で上書き可）
+defaults:
+  - scope: { path: "", type: "posts" }
+    values:
+      layout: post
+      lang: ja
+      math: false
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

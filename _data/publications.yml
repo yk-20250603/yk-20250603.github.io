@@ -1,0 +1,40 @@
+# =========================================================
+#  研究業績（researchmap の内容をここに転記）
+#  各カテゴリは新しい順に書くと、番号つきリストになります
+#  自分の名前は自動で太字（_layouts/home.html の highlight 設定）
+#  links: 任意。label は DOI / PDF / Code / Slides など自由
+# =========================================================
+journals:
+  - authors: "K. Yokoo, A. Coauthor, B. Coauthor"
+    title: "Title of journal paper (sample)"
+    venue: "Journal Name"
+    detail: "vol(issue), pages"
+    year: 2026
+    links:
+      - { label: "DOI", url: "https://doi.org/" }
+  - authors: "A. Coauthor, K. Yokoo, B. Coauthor"
+    title: "Title of journal paper (sample)"
+    venue: "Journal Name"
+    detail: "vol, pages"
+    year: 2020
+    links: []
+
+international:
+  - authors: "K. Yokoo, A. Coauthor"
+    title: "Presentation title (sample)"
+    venue: "International Conference Name, City, Country"
+    year: 2019
+    note: "Oral"
+
+domestic:
+  - authors: "横尾健人, 共著者"
+    title: "発表タイトル（サンプル）"
+    venue: "化学工学会 第○回年会"
+    year: 2020
+    note: "口頭"
+
+others:   # 解説記事・著書・特許など
+  - authors: "横尾健人"
+    title: "解説記事タイトル（サンプル）"
+    venue: "雑誌名"
+    year: 2026
