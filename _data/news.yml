@@ -2,12 +2,19 @@
 #  ニュース（トップに新しい順で表示。上に足していく）
 #  ja / en に Markdown のリンク [文字](URL) も書けます
 # =========================================================
+
 - date: 2026-07-29
   ja: "粉体操作に伴う諸現象に関する勉強会で発表しました。"
   en: "Gave a talk at the study group on phenomena in powder handling."
+
+- date: 2026-07-29
+  ja: "粉体操作に伴う諸現象に関する勉強会で発表しました。"
+  en: "Gave a talk at the study group on phenomena in powder handling."
+  
 - date: 2026-04-01
   ja: "関西大学 環境都市工学部 エネルギー環境・化学工学科 [熱エネルギー工学研究室](https://wps.itc.kansai-u.ac.jp/heat/) に助教として着任しました。"
   en: "Joined the [Thermal Energy Engineering Laboratory](https://wps.itc.kansai-u.ac.jp/heat/), Kansai University, as Assistant Professor."
+  
 - date: 2026-03-31
   ja: "住友化学株式会社を退職しました。"
   en: "Left Sumitomo Chemical Co., Ltd."

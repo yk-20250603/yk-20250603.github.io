@@ -2,44 +2,50 @@
 #  プロフィール（トップページ上部・経歴・教育活動・連絡先）
 #  _ja と _en の両方を書くと、日本語ページ / 英語ページで切り替わります
 # =========================================================
+
 name_ja: "横尾 健人"
 name_en: "Kento YOKOO"
-photo: "/assets/img/profile.svg"        # 写真に差し替え（例: /assets/img/yokoo.jpg）
+photo: "/assets/img/yokoo.png"
 
 position_ja: "助教"
 position_en: "Assistant Professor"
+
 affiliation_ja: "関西大学 環境都市工学部 エネルギー環境・化学工学科<br>熱エネルギー工学研究室"
 affiliation_en: "Thermal Energy Engineering Laboratory,<br>Department of Energy, Environment and Chemical Engineering,<br>Faculty of Environmental and Urban Engineering, Kansai University"
-address_ja: "〒564-8680 大阪府吹田市山手町3-3-35（居室：○号館○○室）"
+
+address_ja: "〒564-8680 大阪府吹田市山手町3丁目3番35号 関西大学 千里山キャンパス 第4学舎2号館研究棟 地下1階 熱エネルギー工学研究室"
 address_en: "3-3-35 Yamate-cho, Suita, Osaka 564-8680, Japan"
 
-# 連絡先（スパム対策で [at] 表記）
+# 連絡先
 email: "yokook [at] kansai-u.ac.jp"
 
-# 一言紹介（ヒーロー部分）
-lead_ja: "test, test"
-lead_en: "I study chemical processes where particles, fluids, and electromagnetic fields interact, combining simulation and experiment to inform equipment design."
+# 一言紹介
+lead_ja: "マイクロ波を用いた化学プロセスや混相流の数値計算の研究をしています．"
+lead_en: "I study microwave assisted chemical processes and numerical simulation methods of multiphase flow."
 
-# 外部リンク（アイコン代わりのラベル）
+# 外部リンク
 links:
   - { label: "researchmap",     url: "https://researchmap.jp/yokook" }
-  - { label: "Google Scholar",  url: "https://scholar.google.com/citations?hl=ja&user=cLlrOR0AAAAJ&view_op=list_works&gmla=AN_4Zu9KmBHRzmgcftvYW3B5LvywtHb1n9oyof3PT8jaq_j2hN2oi4vT4WCehQcUVsqz3YfjJir_G9cckrHWXYzMGJahCZrrhWPxyNI46uRd7lEJlu2HUMbP6y8" }
+  - { label: "Google Scholar",  url:  "https://scholar.google.com/citations?hl=ja&user=cLlrOR0AAAAJ&view_op=list_works&gmla=AN_4Zu9KmBHRzmgcftvYW3B5LvywtHb1n9oyof3PT8jaq_j2hN2oi4vT4WCehQcUVsqz3YfjJir_G9cckrHWXYzMGJahCZrrhWPxyNI46uRd7lEJlu2HUMbP6y8" }
   - { label: "ORCID",           url: "https://orcid.org/0009-0009-6597-5574" }
   - { label: "GitHub",          url: "https://github.com/yk-20250603" }
   - { label: "研究室 / Lab",     url: "https://wps.itc.kansai-u.ac.jp/heat/" }
 
-# 経歴（新しい順）
+# 経歴
 biography:
-  - { date: "2026.04 –", ja: "関西大学 環境都市工学部 エネルギー環境・化学工学科 助教", en: "Assistant Professor, Kansai University" }
-  - { date: "2021.04 – 2026.03",  ja: "住友化学株式会社", en: "Sumitomo Chemical Co., Ltd." }
-  - { date: "2021.03", ja: "九州大学大学院 工学府 物質プロセス工学専攻 博士後期課程修了　博士（工学）", en: "Ph.D. (Eng.), Materials Process Engineering, Kyushu University" }
-  - { date: "2018.03", ja: "九州大学大学院 工学府 化学システム工学専攻 修士課程修了", en: "M.Eng., Chemical Systems Engineering, Kyushu University" }
-  - { date: "2016.03", ja: "九州大学 工学部 物質科学工学科 卒業", en: "B.Eng., Materials Science and Engineering, Kyushu University" }
+- { date: "1993.01", ja: "福岡県に生まれ，福岡市立堤ヶ丘小学校，福岡市立長尾中学校を卒業", en: "I was born in Fukuoka Prefecture and graduated from Fukuoka Municipal Tsutsumigaoka Elementary School and Fukuoka Municipal Nagao Junior High School." }
+- { date: "2012.03", ja: "福岡大学附属大濠高等学校 卒業", en: "I was born in Fukuoka Prefecture and graduated from Fukuoka Municipal Tsutsumigaoka Elementary School and Fukuoka Municipal Nagao Junior High School." }
+- { date: "2016.03", ja: "九州大学 工学部 物質科学工学科 卒業", en: "B.Eng., Materials Science and Engineering, Kyushu University" }
+- { date: "2018.03", ja: "九州大学大学院 工学府 化学システム工学専攻（深井研究室）修士課程修了", en: "M.Eng., Chemical Systems Engineering, Kyushu University" }
+- { date: "2021.03", ja: "九州大学大学院 工学府 物質プロセス工学専攻（岸田研究室）博士後期課程修了　博士（工学）", en: "Ph.D. (Eng.), Materials Process Engineering, Kyushu University" }
+- { date: "2021.04 – 2026.03",  ja: "住友化学株式会社", en: "Sumitomo Chemical Co., Ltd." }
+- { date: "2026.04 –", ja: "関西大学 環境都市工学部 エネルギー環境・化学工学科 助教", en: "Assistant Professor, Kansai University" }
 
 # 教育活動
 teaching:
-  - { term: "2026–", ja: "（担当科目名）", en: "(Course title)" }
-  - { term: "2026–", ja: "（実験・演習名）", en: "(Laboratory course)" }
+- { term: "2026–", ja: "ユニットオペレーション演習２", en: "Unit operation" }
+- { term: "2026–", ja: "物理化学演習", en: "Physical chemistry" }
+- { term: "2026–", ja: "有機化学実験", en: "Organic chemistry" }
 
 # 所属学会
 memberships_ja: "化学工学会，機械学会，熱電学会"
@@ -48,5 +54,8 @@ memberships_en: "SCEJ, JIE, SPTJ, JEMEA (edit me)"
 # 受賞・研究費（空ならセクションごと非表示）
 awards: []
 #  - { date: "2026", ja: "○○賞", en: "○○ Award" }
+
 grants: []
+#  書くときは上の行を「grants:」だけにして、下の行の # を外す（キーは term ではなく date）
+#  - { date: "2026–2027", ja: "", en: "" }
 #  - { date: "2026–2028", ja: "科研費 若手研究「○○」代表", en: "JSPS KAKENHI (Early-Career), PI" }
