@@ -7,6 +7,10 @@ name_ja: "横尾 健人"
 name_en: "Kento YOKOO"
 photo: "/assets/img/yokoo.png"
 
+# 履歴書（PDF）。このパスにファイルを置いて push すると、
+# トップのプロフィール欄にダウンロードボタンが出ます（ファイルが無い間は非表示）
+cv: "/assets/files/CV_yokoo.pdf"
+
 position_ja: "助教"
 position_en: "Assistant Professor"
 
@@ -42,6 +46,8 @@ biography:
 - { date: "2026.04 –", ja: "関西大学 環境都市工学部 エネルギー環境・化学工学科 助教", en: "Assistant Professor, Kansai University" }
 
 # 教育活動
+#  講義資料・シラバスは、各科目の行に links を足すと科目名の横にボタンが出ます（任意）
+#  例: - { term: "2026–", ja: "科目名", en: "Course", links: [ { label: "講義資料", url: "/assets/files/xxx.pdf" }, { label: "シラバス", url: "https://..." } ] }
 teaching:
 - { term: "2026–", ja: "ユニットオペレーション演習２", en: "Unit operation" }
 - { term: "2026–", ja: "物理化学演習", en: "Physical chemistry" }

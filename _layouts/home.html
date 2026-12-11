@@ -23,7 +23,13 @@ layout: default
     <p class="position">{{ P[kPos] }}</p>
     <p class="aff">{{ P[kAff] }}</p>
     <p class="lead">{{ P[kLead] }}</p>
+    {%- comment -%} 履歴書：profile.yml の cv に書いた PDF がサイト内に実在するときだけボタンを出す {%- endcomment -%}
+    {%- assign cv_file = nil -%}
+    {%- if P.cv and P.cv != "" -%}
+      {%- assign cv_file = site.static_files | where: "path", P.cv | first -%}
+    {%- endif %}
     <p class="links">
+      {%- if cv_file %}<a class="cv" href="{{ P.cv | relative_url }}" download>{% if L == "en" %}CV (PDF){% else %}履歴書 (PDF){% endif %}</a>{% endif -%}
       {%- for l in P.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor -%}
     </p>
   </div>
@@ -121,7 +127,7 @@ layout: default
 <section class="sec" id="teaching">
   <h2>{% if L == "en" %}Teaching{% else %}教育活動{% endif %}</h2>
   <ul class="plain">
-    {%- for t in P.teaching %}<li><span class="date">{{ t.term }}</span>{{ t[L] }}</li>{% endfor %}
+    {%- for t in P.teaching %}<li><span class="date">{{ t.term }}</span>{{ t[L] }}{% for l in t.links %} <a class="plink" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor %}</li>{% endfor %}
   </ul>
   {%- if P.awards.size > 0 %}
   <h3>{% if L == "en" %}Awards{% else %}受賞{% endif %}</h3>
@@ -138,3 +144,21 @@ layout: default
   <h2>Contact</h2>
   <p>{{ P[kAff] }}<br>{{ P[kAddr] }}<br>E-mail: <code>{{ P.email }}</code></p>
 </section>
+
+<!-- ===== リンク集（_data/links.yml） ===== -->
+{%- assign LK = site.data.links -%}
+{%- if LK and LK.size > 0 %}
+<section class="sec" id="links">
+  <h2>{% if L == "en" %}Links{% else %}リンク集{% endif %}</h2>
+  {%- for g in LK %}
+  <h3>{{ g[kTitle] }}</h3>
+  <ul class="plain linklist">
+    {%- for it in g.links %}
+    {%- assign nm = it.name -%}
+    {%- if L == "en" and it.name_en %}{% assign nm = it.name_en %}{% endif %}
+    <li><a href="{{ it.url }}" target="_blank" rel="noopener">{{ nm }}</a>{% if it[kDesc] %}<span class="desc">{{ it[kDesc] }}</span>{% endif %}</li>
+    {%- endfor %}
+  </ul>
+  {%- endfor %}
+</section>
+{%- endif %}

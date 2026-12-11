@@ -1,10 +1,13 @@
 # =========================================================
 #  研究業績
-#  Google Scholar の内容を転記（2026-12-11 時点）
+#  Google Scholar と researchmap の内容を転記（2026-12-11 時点）
 #    https://scholar.google.com/citations?user=cLlrOR0AAAAJ
+#    https://researchmap.jp/yokook
 #  各カテゴリは新しい順に書くと、番号つきリストになります
 #  自分の名前は自動で太字（_layouts/home.html の highlight 設定）
 #  links: 任意。label は DOI / PDF / Code / Slides など自由
+#    発表スライドは該当する発表の links に足す
+#    例: links: [ { label: "Slides", url: "/assets/files/xxx.pdf" } ]
 # =========================================================
 journals:
   - authors: "K. Yokoo, M. Kishida, T. Yamamoto"
@@ -72,30 +75,98 @@ journals:
       - { label: "DOI", url: "https://doi.org/10.1016/j.powtec.2017.09.035" }
 
 international:
-  # SETAC の2件は Google Scholar 上で年が空欄のため、大会回数から開催年を記入（要確認）
   - authors: "K. Yokoo, S. Tanaka, Y. Matoba, K. Kuga, K. Ito"
     title: "Simulation of Chemical Transfer in the Human Airway Following Aerosol Deposition Using a Fugacity Model Incorporating CFD"
     venue: "SETAC North America 46th Annual Meeting"
     year: 2025
+    note: "Poster"
   - authors: "K. Yokoo, S. Tanaka, M. Niwano, Y. Matoba, K. Kuga, S.J. Yoo, K. Ito"
     title: "Computational Fluid and Particle Dynamics Modeling for Repeated Inhalation Exposure Assessment with OpenFOAM"
     venue: "SETAC North America 44th Annual Meeting"
     year: 2023
+    note: "Poster"
   - authors: "K. Yokoo, M. Kishida, T. Yamamoto"
     title: "CFD-IBM-DEM analysis of PM filtration in fluidized bed based on force balance to evaluate operation conditions"
     venue: "2020 AIChE Annual Meeting"
     year: 2020
+    note: "Oral"
   - authors: "K. Yokoo, T. Yamamoto, H. Matsune, M. Kishida, J. Tatebayashi"
     title: "Kinetic Modeling of Low-Temperature PM Combustion with Relative Velocity in the Presence of Water Vapor"
     venue: "2019 AIChE Annual Meeting"
     year: 2019
+    note: "Oral"
+  - authors: "K. Yokoo, T. Yamamoto, H. Matsune, M. Kishida, J. Tatebayashi"
+    title: "CFD-DEM analysis of PM filtration due to adhesion force using fluidized bed"
+    venue: "Asian Pacific Confederation of Chemical Engineering"
+    year: 2019
+    note: "Oral"
+  - authors: "T. Yamamoto, K. Yokoo, H. Matsune, M. Kishida, J. Tatebayashi"
+    title: "Reduction of continuous regeneration temperature by potassium catalysis in fluidized bed type PM removal device"
+    venue: "European Aerosol Conference"
+    year: 2019
+    note: "Oral"
+  - authors: "T. Yamamoto, K. Yokoo, H. Matsune, M. Kishida, J. Tatebayashi"
+    title: "PM combustion enhancement effect and reaction mechanism by potassium in continuous regeneration type PM removal device"
+    venue: "11th Asian Aerosol Conference"
+    year: 2019
+    note: "Oral"
+  - authors: "T. Yamamoto, K. Yokoo, A. Kusu, J. Tatebayashi"
+    title: "Effect of bed temperature on fluidized bed type PM removal device"
+    venue: "10th World Congress of Chemical Engineering"
+    year: 2017
+    note: "Poster"
+  - authors: "K. Yokoo, T. Yamamoto, J. Tatebayashi"
+    title: "Kinetic modeling of carbon oxidation on continuous regeneration at low temperature of numerical simulation of fluidized bed type PM removal device"
+    venue: "10th World Congress of Chemical Engineering"
+    year: 2017
+    note: "Oral"
+  - authors: "K. Yokoo, T. Yamamoto, J. Tatebayashi"
+    title: "Effect of water vapor in continuous regeneration type PM removal device using fluidized bed"
+    venue: "The 25th International Symposium on Chemical Engineering"
+    year: 2016
+    note: "Poster"
 
 domestic:
-  - authors: "K. Yokoo, T. Yamamoto, M. Kishida"
-    title: "CFD-IBM-DEM numerical simulation on the relationship between fluidization state and PM2.5 filtration in fluidized bed"
-    venue: "数値流体力学シンポジウム講演論文集 (CD-ROM)"
-    detail: "34, 2-4"
+  - authors: "横尾 健人"
+    title: "流動層を用いた PM2.5 除去装置の開発 －実験から離散要素法による数値シミュレーションまで－"
+    venue: "粉体操作に伴う諸現象に関する勉強会（夏の若手勉強会）"
+    year: 2026
+    note: "招待講演"
+  - authors: "山本 剛, 山本 真輝, 横尾 健人, 岸田 昌浩"
+    title: "流動層式PM除去装置のディーゼルエンジンへの適用とその捕集挙動"
+    venue: "第61回日本伝熱シンポジウム"
+    year: 2024
+    note: "口頭"
+  - authors: "山本 剛, 山崎 智行, 横尾 健人, 岸田 昌浩"
+    title: "流動層式PM除去装置における流動媒体粒径の影響"
+    venue: "第60回日本伝熱シンポジウム"
+    year: 2023
+    note: "口頭"
+  - authors: "山本 剛, 横尾 健人, 脇坂 明伸, 大島 一真, 岸田 昌浩"
+    title: "カリウム触媒の増強による流動層式PM除去装置の連続再生温度のさらなる低減"
+    venue: "第59回日本伝熱シンポジウム"
+    year: 2022
+    note: "口頭"
+  - authors: "山本 剛, 横尾 健人, 岸田 昌浩"
+    title: "カリウム触媒と水蒸気を用いたPM燃焼促進による流動層式PM除去装置の連続再生温度の低減"
+    venue: "第58回日本伝熱シンポジウム"
+    year: 2021
+    note: "口頭"
+  - authors: "横尾 健人, 山本 剛, 岸田 昌浩"
+    title: "CFD-IBM-DEM数値計算による流動層フィルタの流動状態とPM2.5除去の関係"
+    venue: "第34回数値流体力学シンポジウム"
     year: 2020
+    note: "口頭"
+  - authors: "山崎 智行, 横尾 健人, 山本 剛, 岸田 昌浩"
+    title: "流動層を用いた連続再生式PM除去装置の処理量増加と燃焼挙動に与える影響"
+    venue: "第58回燃焼シンポジウム"
+    year: 2020
+    note: "口頭"
+  - authors: "横尾 健人, 山本 剛, 岸田 昌浩"
+    title: "PM2.5の凝集構造が充填層フィルタの集塵性能及ぼす影響に関する数値計算"
+    venue: "化学工学会 第51回秋季大会"
+    year: 2020
+    note: "口頭"
   - authors: "K. Yokoo, T. Yamamoto, M. Kishida"
     title: "CFD-DEM simulation of fluidized bed type PM2.5 removal device to investigate the effects of operating conditions"
     venue: "The Proceedings of Mechanical Engineering Congress, Japan"
@@ -103,6 +174,71 @@ domestic:
     year: 2020
     links:
       - { label: "DOI", url: "https://doi.org/10.1299/jsmemecj.2020.s05421" }
+  - authors: "横尾 健人, 山本 剛, 岸田 昌浩"
+    title: "CFD-IBM-DEM数値計算に基づく流動層を用いたPM2.5除去に関するベッド粒子径の影響"
+    venue: "混相流シンポジウム"
+    year: 2020
+    note: "口頭"
+  - authors: "山本 剛, 横尾 健人, 岸田 昌浩"
+    title: "流動層式PM除去装置における水蒸気による連続再生温度の低下"
+    venue: "第57回日本伝熱シンポジウム"
+    year: 2020
+    note: "口頭"
+  - authors: "横尾 健人, 山本 剛, 松根 英樹, 岸田 昌浩, 舘林 恂"
+    title: "流動層式PM除去装置におけるPM捕集挙動のCFD-DEMシミュレーション"
+    venue: "化学工学会第85年会"
+    year: 2020
+    note: "口頭"
+  - authors: "横尾 健人, 山本 剛, 松根 英樹, 岸田 昌浩, 舘林 恂"
+    title: "流動層式PM除去装置の低温連続再生におけるミネラル分と水蒸気の相乗効果"
+    venue: "第50回秋季大会"
+    year: 2018
+    note: "口頭"
+  - authors: "山本 剛, 横尾 健人, 楠 昂高, 松根 英樹, 岸田 昌浩, 舘林 恂"
+    title: "カリウムによるPM燃焼促進と粒子間付着力を利用した連続再生式 PM 除去装置の低温化"
+    venue: "第55回日本伝熱シンポジウム"
+    year: 2018
+    note: "口頭"
+  - authors: "横尾 健人, 山本 剛, 松根 英樹, 岸田 昌浩, 舘林 恂"
+    title: "流動層を用いた連続再生式PM2.5除去装置における最適条件の探索と低温化"
+    venue: "化学工学会第84年会"
+    year: 2018
+    note: "ポスター"
+  - authors: "横尾 健人, 山本 剛, 松根 英樹, 岸田 昌浩, 舘林 恂"
+    title: "流動層を用いた連続再生式PM除去装置におけるPM捕集燃焼処理への水蒸気の影響"
+    venue: "第55回燃焼シンポジウム"
+    year: 2017
+    note: "口頭"
+  - authors: "山本 剛, 横尾 健人, 楠 昂高, 松根 英樹, 岸田 昌浩, 舘林 恂"
+    title: "ミネラル分を用いた連続再生式PM2.5除去装置の作動温度の低減"
+    venue: "化学工学会第49回秋季大会"
+    year: 2017
+    note: "口頭"
+  - authors: "横尾 健人, 山本 剛, 松根 英樹, 岸田 昌浩, 舘林 恂"
+    title: "水蒸気存在下におけるPM燃焼モデル構築と連続再生式PM除去装置の数値解析への応用"
+    venue: "化学工学会第49回秋季大会"
+    year: 2017
+    note: "口頭"
+  - authors: "山本 剛, 横尾 健人, 楠 昂高, 舘林 恂"
+    title: "粒子間付着力を利用した高効率連続再生式PM2.5除去装置の開発"
+    venue: "第54回日本伝熱シンポジウム"
+    year: 2017
+    note: "口頭"
+  - authors: "横尾 健人, 山本 剛, 舘林 恂"
+    title: "連続再生式PM除去装置におけるPM低温燃焼への水蒸気の影響"
+    venue: "化学工学会第82年会"
+    year: 2017
+    note: "口頭"
+  - authors: "横尾 健人, 山本 剛, 深井 潤, 舘林 恂"
+    title: "低温域における炭素の燃焼速度測定と流動層式PM除去装置の数値解析への応用"
+    venue: "燃焼シンポジウム"
+    year: 2016
+    note: "口頭"
+  - authors: "横尾 健人, 山本 剛, 深井 潤, 舘林 恂"
+    title: "流動層を用いた連続再生式PM除去装置における水蒸気のPM燃焼促進効果"
+    venue: "化学工学会第48回秋季大会"
+    year: 2016
+    note: "口頭"
 
 others: []   # 解説記事・著書・特許など（空ならセクションごと非表示）
 #  - authors: "横尾健人"

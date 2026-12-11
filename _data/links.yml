@@ -1,0 +1,29 @@
+# =========================================================
+#  リンク集（トップページの Contact の下に表示）
+#  グループごとに title_ja / title_en と links を書きます
+#  links の各行:
+#    name     : 表示名（必須）
+#    name_en  : 英語ページでの表示名（任意。なければ name を使う）
+#    url      : リンク先（必須）
+#    desc_ja / desc_en : 一言説明（任意）
+#  このファイルを空にすると、セクションごと非表示になります
+# =========================================================
+- title_ja: "数値計算ソフトウェア"
+  title_en: "Simulation Software"
+  links:
+    - { name: "OpenFOAM", url: "https://www.openfoam.com/", desc_ja: "オープンソースの CFD", desc_en: "Open-source CFD" }
+    - { name: "LAMMPS", url: "https://www.lammps.org/", desc_ja: "分子動力学", desc_en: "Molecular dynamics" }
+    - { name: "Quantum ESPRESSO", url: "https://www.quantum-espresso.org/", desc_ja: "第一原理計算（平面波 DFT）", desc_en: "First-principles calculations (plane-wave DFT)" }
+    - { name: "ParaView", url: "https://www.paraview.org/", desc_ja: "可視化", desc_en: "Visualization" }
+
+- title_ja: "データベース"
+  title_en: "Databases"
+  links:
+    - { name: "NIST Chemistry WebBook", url: "https://webbook.nist.gov/chemistry/", desc_ja: "熱物性・分光データ", desc_en: "Thermophysical and spectroscopic data" }
+    - { name: "Materials Project", url: "https://materialsproject.org/", desc_ja: "無機材料の計算データベース", desc_en: "Computed database of inorganic materials" }
+
+- title_ja: "学会"
+  title_en: "Academic Societies"
+  links:
+    - { name: "化学工学会", name_en: "The Society of Chemical Engineers, Japan (SCEJ)", url: "https://www.scej.org/" }
+    - { name: "粉体工学会", name_en: "The Society of Powder Technology, Japan (SPTJ)", url: "https://www.sptj.jp/" }
