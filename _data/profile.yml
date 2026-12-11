@@ -34,7 +34,7 @@ links:
 # 経歴
 biography:
 - { date: "1993.01", ja: "福岡県に生まれ，福岡市立堤ヶ丘小学校，福岡市立長尾中学校を卒業", en: "I was born in Fukuoka Prefecture and graduated from Fukuoka Municipal Tsutsumigaoka Elementary School and Fukuoka Municipal Nagao Junior High School." }
-- { date: "2012.03", ja: "福岡大学附属大濠高等学校 卒業", en: "I was born in Fukuoka Prefecture and graduated from Fukuoka Municipal Tsutsumigaoka Elementary School and Fukuoka Municipal Nagao Junior High School." }
+- { date: "2012.03", ja: "福岡大学附属大濠高等学校 卒業", en: "Graduated from Fukuoka University Ohori Senior High School" }
 - { date: "2016.03", ja: "九州大学 工学部 物質科学工学科 卒業", en: "B.Eng., Materials Science and Engineering, Kyushu University" }
 - { date: "2018.03", ja: "九州大学大学院 工学府 化学システム工学専攻（深井研究室）修士課程修了", en: "M.Eng., Chemical Systems Engineering, Kyushu University" }
 - { date: "2021.03", ja: "九州大学大学院 工学府 物質プロセス工学専攻（岸田研究室）博士後期課程修了　博士（工学）", en: "Ph.D. (Eng.), Materials Process Engineering, Kyushu University" }
