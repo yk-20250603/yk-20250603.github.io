@@ -1,40 +1,111 @@
 # =========================================================
-#  研究業績（researchmap の内容をここに転記）
+#  研究業績
+#  Google Scholar の内容を転記（2026-12-11 時点）
+#    https://scholar.google.com/citations?user=cLlrOR0AAAAJ
 #  各カテゴリは新しい順に書くと、番号つきリストになります
 #  自分の名前は自動で太字（_layouts/home.html の highlight 設定）
 #  links: 任意。label は DOI / PDF / Code / Slides など自由
 # =========================================================
 journals:
-  - authors: "K. Yokoo, A. Coauthor, B. Coauthor"
-    title: "Title of journal paper (sample)"
-    venue: "Journal Name"
-    detail: "vol(issue), pages"
-    year: 2026
+  - authors: "K. Yokoo, M. Kishida, T. Yamamoto"
+    title: "CFD-IBM-DEM simulation for elucidation of PM filtration mechanisms in fluidized bed filter"
+    venue: "Powder Technology"
+    detail: "402, 117336"
+    year: 2022
     links:
-      - { label: "DOI", url: "https://doi.org/" }
-  - authors: "A. Coauthor, K. Yokoo, B. Coauthor"
-    title: "Title of journal paper (sample)"
-    venue: "Journal Name"
-    detail: "vol, pages"
+      - { label: "DOI", url: "https://doi.org/10.1016/j.powtec.2022.117336" }
+  - authors: "K. Yokoo, T. Yamazaki, M. Kishida, T. Yamamoto"
+    title: "Increase in processing flue gas flow rate while maintaining the fluidization state and filtration performance in a low-temperature continuous regeneration filter using a fluidized bed"
+    venue: "Advanced Powder Technology"
+    detail: "33(3), 103508"
+    year: 2022
+    links:
+      - { label: "DOI", url: "https://doi.org/10.1016/j.apt.2022.103508" }
+  - authors: "K. Yokoo, M. Kishida, T. Yamamoto"
+    title: "Numerical investigation of PM filtration in fluidized-bed-type PM removal device based on force balance via CFD-DEM simulation"
+    venue: "Powder Technology"
+    detail: "380, 506-517"
+    year: 2021
+    links:
+      - { label: "DOI", url: "https://doi.org/10.1016/j.powtec.2020.11.056" }
+  - authors: "K. Yokoo, A. Wakizaka, M. Kishida, T. Yamamoto"
+    title: "Experimental and numerical investigation of catalytic PM combustion in a fluidized bed type PM removal device for low-temperature continuous regeneration"
+    venue: "Advanced Powder Technology"
+    detail: "32(1), 151-165"
+    year: 2021
+    links:
+      - { label: "DOI", url: "https://doi.org/10.1016/j.apt.2020.11.024" }
+  - authors: "K. Yokoo, M. Kishida, T. Yamamoto"
+    title: "Parallelization of DEM simulation on distributed-memory computer via three-dimensional slice grid method"
+    venue: "Mechanical Engineering Letters"
+    detail: "6, 20-00444"
     year: 2020
-    links: []
+    links:
+      - { label: "DOI", url: "https://doi.org/10.1299/mel.20-00444" }
+  - authors: "K. Yokoo, A. Kusu, M. Kishida, J. Tatebayashi, T. Yamamoto"
+    title: "PM combustion enhancement to reduce continuous regeneration temperature of fluidized bed type PM removal device using catalyst-doped bed particle"
+    venue: "Chemical Engineering Journal"
+    detail: "388, 124247"
+    year: 2020
+    links:
+      - { label: "DOI", url: "https://doi.org/10.1016/j.cej.2020.124247" }
+  - authors: "K. Yokoo, H. Matsune, M. Kishida, J. Tatebayashi, T. Yamamoto"
+    title: "Kinetic modeling of PM combustion with relative velocity at low-temperature and numerical simulation of continuous regenerating type PM removal device that uses a fluidized bed"
+    venue: "Advanced Powder Technology"
+    detail: "31(2), 718-729"
+    year: 2020
+    links:
+      - { label: "DOI", url: "https://doi.org/10.1016/j.apt.2019.11.027" }
+  - authors: "K. Yokoo, H. Matsune, M. Kishida, J. Tatebayashi, T. Yamamoto"
+    title: "Promoting effect of water vapor on particle matter combustion in a low-temperature continuous regeneration type PM removal device using a fluidized bed"
+    venue: "Powder Technology"
+    detail: "355, 657-666"
+    year: 2019
+    links:
+      - { label: "DOI", url: "https://doi.org/10.1016/j.powtec.2019.07.080" }
+  - authors: "T. Yamamoto, K. Yokoo, A. Kusu, J. Tatebayashi"
+    title: "Highly efficient particulate matter removal by a fluidized-bed-type device operated in continuous regeneration mode"
+    venue: "Powder Technology"
+    detail: "323, 86-94"
+    year: 2018
+    links:
+      - { label: "DOI", url: "https://doi.org/10.1016/j.powtec.2017.09.035" }
 
 international:
-  - authors: "K. Yokoo, A. Coauthor"
-    title: "Presentation title (sample)"
-    venue: "International Conference Name, City, Country"
+  # SETAC の2件は Google Scholar 上で年が空欄のため、大会回数から開催年を記入（要確認）
+  - authors: "K. Yokoo, S. Tanaka, Y. Matoba, K. Kuga, K. Ito"
+    title: "Simulation of Chemical Transfer in the Human Airway Following Aerosol Deposition Using a Fugacity Model Incorporating CFD"
+    venue: "SETAC North America 46th Annual Meeting"
+    year: 2025
+  - authors: "K. Yokoo, S. Tanaka, M. Niwano, Y. Matoba, K. Kuga, S.J. Yoo, K. Ito"
+    title: "Computational Fluid and Particle Dynamics Modeling for Repeated Inhalation Exposure Assessment with OpenFOAM"
+    venue: "SETAC North America 44th Annual Meeting"
+    year: 2023
+  - authors: "K. Yokoo, M. Kishida, T. Yamamoto"
+    title: "CFD-IBM-DEM analysis of PM filtration in fluidized bed based on force balance to evaluate operation conditions"
+    venue: "2020 AIChE Annual Meeting"
+    year: 2020
+  - authors: "K. Yokoo, T. Yamamoto, H. Matsune, M. Kishida, J. Tatebayashi"
+    title: "Kinetic Modeling of Low-Temperature PM Combustion with Relative Velocity in the Presence of Water Vapor"
+    venue: "2019 AIChE Annual Meeting"
     year: 2019
-    note: "Oral"
 
 domestic:
-  - authors: "横尾健人, 共著者"
-    title: "発表タイトル（サンプル）"
-    venue: "化学工学会 第○回年会"
+  - authors: "K. Yokoo, T. Yamamoto, M. Kishida"
+    title: "CFD-IBM-DEM numerical simulation on the relationship between fluidization state and PM2.5 filtration in fluidized bed"
+    venue: "数値流体力学シンポジウム講演論文集 (CD-ROM)"
+    detail: "34, 2-4"
     year: 2020
-    note: "口頭"
+  - authors: "K. Yokoo, T. Yamamoto, M. Kishida"
+    title: "CFD-DEM simulation of fluidized bed type PM2.5 removal device to investigate the effects of operating conditions"
+    venue: "The Proceedings of Mechanical Engineering Congress, Japan"
+    detail: "2020, S05421"
+    year: 2020
+    links:
+      - { label: "DOI", url: "https://doi.org/10.1299/jsmemecj.2020.s05421" }
 
-others:   # 解説記事・著書・特許など
-  - authors: "横尾健人"
-    title: "解説記事タイトル（サンプル）"
-    venue: "雑誌名"
-    year: 2026
+others: []   # 解説記事・著書・特許など（空ならセクションごと非表示）
+#  - authors: "横尾健人"
+#    title: "解説記事タイトル"
+#    venue: "雑誌名"
+#    year: 2026
